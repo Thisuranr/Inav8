@@ -38,7 +38,7 @@ export default function AboutPage() {
     >
       {/* Page Header */}
       <section data-testid="about-header" className="pt-16 pb-24 md:pt-24 md:pb-32 relative">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_30%_30%,_rgba(255,255,255,0.03)_0%,_transparent_50%)]" />
+        <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_at_30%_30%,_rgba(255,255,255,0.03)_0%,_transparent_50%)]" />
         <div className="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-24">
           <ScrollReveal>
             <p className="text-xs font-mono tracking-[0.3em] text-zinc-500 uppercase mb-4">About Us</p>
@@ -152,7 +152,7 @@ export default function AboutPage() {
 
       {/* Stats */}
       <section data-testid="stats-section" className="py-24 md:py-32 relative">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_50%,_rgba(255,255,255,0.02)_0%,_transparent_50%)]" />
+        <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_at_50%_50%,_rgba(255,255,255,0.02)_0%,_transparent_50%)]" />
         <div className="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-24">
           <StaggerContainer className="grid grid-cols-2 lg:grid-cols-4 gap-6" staggerDelay={0.1}>
             {stats.map(({ value, label, icon: Icon }) => (
@@ -173,7 +173,7 @@ export default function AboutPage() {
 
       {/* CTA */}
       <section className="py-24 md:py-32 text-center relative">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_50%,_rgba(255,255,255,0.03)_0%,_transparent_50%)]" />
+        <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_at_50%_50%,_rgba(255,255,255,0.03)_0%,_transparent_50%)]" />
         <div className="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-24">
           <ScrollReveal>
             <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight text-white mb-6">

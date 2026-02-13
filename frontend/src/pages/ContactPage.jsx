@@ -70,7 +70,7 @@ export default function ContactPage() {
     >
       {/* Page Header */}
       <section data-testid="contact-header" className="pt-16 pb-24 md:pt-24 md:pb-32 relative">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_20%_30%,_rgba(255,255,255,0.03)_0%,_transparent_50%)]" />
+        <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_at_20%_30%,_rgba(255,255,255,0.03)_0%,_transparent_50%)]" />
         <div className="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-24">
           <ScrollReveal>
             <p className="text-xs font-mono tracking-[0.3em] text-zinc-500 uppercase mb-4">Contact</p>

@@ -93,7 +93,7 @@ export default function HomePage() {
         data-testid="hero-section"
         className="relative min-h-[90vh] flex items-center py-24 md:py-32 overflow-hidden"
       >
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_20%_50%,_rgba(255,255,255,0.03)_0%,_transparent_50%)] pointer-events-none" />
+        <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_at_20%_50%,_rgba(255,255,255,0.03)_0%,_transparent_50%)] pointer-events-none" />
         <div className="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-24 w-full relative z-10">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
             {/* Left: Text */}
@@ -165,7 +165,7 @@ export default function HomePage() {
 
       {/* ===== SERVICES PREVIEW ===== */}
       <section data-testid="services-preview" className="py-24 md:py-32 relative">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_80%_20%,_rgba(255,255,255,0.02)_0%,_transparent_50%)]" />
+        <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_at_80%_20%,_rgba(255,255,255,0.02)_0%,_transparent_50%)]" />
         <div className="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-24">
           <ScrollReveal>
             <p className="text-xs font-mono tracking-[0.3em] text-zinc-500 uppercase mb-4">What We Do</p>
@@ -234,7 +234,7 @@ export default function HomePage() {
 
       {/* ===== FEATURED WORK ===== */}
       <section data-testid="featured-work" className="py-24 md:py-32 relative">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_80%,_rgba(255,255,255,0.02)_0%,_transparent_50%)]" />
+        <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_at_50%_80%,_rgba(255,255,255,0.02)_0%,_transparent_50%)]" />
         <div className="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-24">
           <ScrollReveal>
             <p className="text-xs font-mono tracking-[0.3em] text-zinc-500 uppercase mb-4">Portfolio</p>
@@ -311,7 +311,7 @@ export default function HomePage() {
 
       {/* ===== CTA STRIP ===== */}
       <section data-testid="cta-strip" className="py-24 md:py-32 relative">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_50%,_rgba(255,255,255,0.03)_0%,_transparent_50%)]" />
+        <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_at_50%_50%,_rgba(255,255,255,0.03)_0%,_transparent_50%)]" />
         <div className="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-24 text-center">
           <ScrollReveal>
             <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight text-white mb-6">
