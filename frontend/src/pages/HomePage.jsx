@@ -93,8 +93,8 @@ export default function HomePage() {
         data-testid="hero-section"
         className="relative min-h-[90vh] flex items-center py-24 md:py-32 overflow-hidden"
       >
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_20%_50%,_rgba(255,255,255,0.03)_0%,_transparent_50%)]" />
-        <div className="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-24 w-full">
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_20%_50%,_rgba(255,255,255,0.03)_0%,_transparent_50%)] pointer-events-none" />
+        <div className="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-24 w-full relative z-10">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
             {/* Left: Text */}
             <div className="flex flex-col gap-8">
