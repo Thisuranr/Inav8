@@ -1,0 +1,114 @@
+{
+  "brand_identity": {
+    "name": "Inav8",
+    "core_values": ["Futuristic", "Precision", "Stealth", "Premium"],
+    "tone": "Elite, Sophisticated, Minimalist, Tech-Forward",
+    "theme_mode": "dark"
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Space Grotesk, sans-serif",
+      "body": "Manrope, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "scale": {
+      "h1": "text-6xl md:text-8xl font-bold tracking-tighter leading-none",
+      "h2": "text-4xl md:text-6xl font-semibold tracking-tight",
+      "h3": "text-2xl md:text-3xl font-medium tracking-tight",
+      "body": "text-base md:text-lg text-muted-foreground leading-relaxed",
+      "caption": "text-xs font-mono tracking-widest uppercase text-muted-foreground"
+    },
+    "installation": "Import 'Space Grotesk' and 'Manrope' from Google Fonts in index.css"
+  },
+  "colors": {
+    "palette": {
+      "background": "#050505",
+      "surface": "#121212",
+      "surface_hover": "#1a1a1a",
+      "border": "#27272a",
+      "primary": "#ffffff",
+      "secondary": "#a1a1aa",
+      "accent": "#ffffff"
+    },
+    "rules": [
+      "Strict Monochrome: No colored accents (red, blue, green) allowed.",
+      "Use opacity and texture instead of different hues.",
+      "Gradients should be subtle fade-outs (e.g., black to transparent) or soft 'spotlights' in dark gray.",
+      "Text hierarchy: White for headings, Zinc-400 for body, Zinc-600 for subtle details."
+    ]
+  },
+  "layout": {
+    "spacing": {
+      "section_padding": "py-24 md:py-32",
+      "container_padding": "px-6 md:px-12 lg:px-24",
+      "grid_gap": "gap-8 md:gap-12"
+    },
+    "grid_system": "Bento Grid: Mixed spans (col-span-1, col-span-2) to create asymmetry.",
+    "containers": "Max width 1400px centered.",
+    "z_index": {
+      "header": 50,
+      "modal": 100,
+      "background_effects": 0,
+      "content": 10
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-white text-black hover:bg-zinc-200 rounded-full px-8 py-6 text-sm font-medium transition-all duration-300 hover:scale-105",
+      "secondary": "bg-transparent border border-zinc-800 text-white hover:bg-zinc-900 rounded-full px-8 py-6 text-sm font-medium transition-all duration-300",
+      "ghost": "text-zinc-400 hover:text-white transition-colors duration-300"
+    },
+    "cards": {
+      "style": "bg-black/40 backdrop-blur-md border border-white/10 hover:border-white/20 transition-all duration-500 rounded-2xl p-8 group",
+      "hover_effect": "Glow effect or border-light-up on hover."
+    },
+    "inputs": {
+      "style": "bg-zinc-900/50 border border-zinc-800 focus:border-white/50 text-white rounded-lg p-4 transition-all outline-none"
+    },
+    "hero": {
+      "visual": "CSS-only Geometric Placeholder. Use 'linear-gradient' and 'mask-image' to create a glowing grid or aurora effect. NO IMAGES.",
+      "layout": "Split layout: Left text, Right visual (or centered for max impact)."
+    },
+    "header": {
+      "style": "fixed top-0 w-full z-50 bg-black/50 backdrop-blur-xl border-b border-white/5",
+      "height": "h-20"
+    }
+  },
+  "visual_enhancers": {
+    "gradients": "Radial gradient overlays for 'spotlight' effects: 'bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-zinc-800/20 via-black to-black'",
+    "noise": "Add a fixed noise overlay at 3% opacity to the entire body to reduce banding.",
+    "borders": "1px borders with 10-20% opacity white.",
+    "shadows": "Soft ambient shadows: 'shadow-[0_0_40px_-10px_rgba(255,255,255,0.05)]'"
+  },
+  "motion": {
+    "library": "framer-motion",
+    "defaults": {
+      "duration": 0.6,
+      "ease": "[0.22, 1, 0.36, 1]"
+    },
+    "types": [
+      "Staggered Fade In: For lists and grids.",
+      "Scroll Reveal: Elements slide up and fade in as they enter viewport.",
+      "Parallax: Subtle Y-axis movement for background elements.",
+      "Hover: Scale up (1.02) or border color change."
+    ]
+  },
+  "images": {
+    "team_testimonials": [
+      "https://images.unsplash.com/photo-1628070436462-1fb43bceecf7",
+      "https://images.unsplash.com/photo-1605464705085-b7234de7a4dd"
+    ],
+    "abstract_backgrounds": [
+      "https://images.unsplash.com/photo-1759259941547-a64b224a0125",
+      "https://images.unsplash.com/photo-1613969673101-c982c30287f2"
+    ],
+    "placeholders": "Use CSS gradients or abstract SVG patterns if images are not appropriate."
+  },
+  "universal_guidelines": [
+    "Force Dark Mode: Set 'dark' class on HTML/Body by default. Inav8 does not have a light mode.",
+    "Accessibility: Ensure text contrast meets WCAG AA (White on Black is usually fine, watch out for Gray on Black).",
+    "Responsive: Mobile first. Stack grids on mobile. Reduce font sizes on mobile.",
+    "Testing: Add 'data-testid' to all interactive elements."
+  ],
+  "instructions_to_main_agent": "1. Set up Tailwind for strict dark mode. 2. Create the 'Aurora' or 'Grid' CSS component for the Hero. 3. Build the shared Layout (Header/Footer). 4. Implement the Home page with heavy framer-motion. 5. Build reusable UI components (ServiceCard, TestimonialCard). 6. Ensure all inputs/forms use Shadcn with custom styling."
+}
