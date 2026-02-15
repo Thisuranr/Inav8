@@ -32,6 +32,12 @@ Build a high-end, futuristic, smooth, sophisticated black-and-white marketing we
 - **Typography**: Syne (headings) + Outfit (body) from Google Fonts
 - **Components**: ScrollReveal, StaggerContainer, HeroVisual (CSS geometric placeholder)
 
+## Update (Feb 15, 2026)
+- **Spline 3D Hero**: Replaced CSS geometric placeholder with interactive Spline 3D robot scene
+- **New Components**: SplineScene (splite.jsx), Spotlight (spotlight.jsx)
+- **Dependencies Added**: @splinetool/runtime, @splinetool/react-spline
+- **Spotlight Animation**: Added aceternity-style SVG spotlight to hero section background
+
 ## Testing Results
 - Frontend: 95% → 100% after fix
 - All navigation, forms, accordions, mobile responsiveness verified
