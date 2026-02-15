@@ -6,6 +6,7 @@ import {
   Zap, ArrowRight, Shield, Star, Code
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { Spotlight } from '@/components/ui/spotlight';
 import { ScrollReveal, StaggerContainer, staggerItem } from '@/components/ScrollReveal';
 import HeroVisual from '@/components/HeroVisual';
 
