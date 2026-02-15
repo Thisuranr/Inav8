@@ -104,7 +104,8 @@ module.exports = {
         'float-slow': 'float-slow 10s ease-in-out infinite 2s',
         'glow-pulse': 'glow-pulse 4s ease-in-out infinite',
         'grid-move': 'grid-move 20s linear infinite',
-        'pulse-soft': 'pulse-soft 3s ease-in-out infinite'
+        'pulse-soft': 'pulse-soft 3s ease-in-out infinite',
+        'spotlight': 'spotlight 2s ease .75s 1 forwards'
       }
     }
   },
