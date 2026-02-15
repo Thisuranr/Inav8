@@ -94,7 +94,7 @@ export default function HomePage() {
         data-testid="hero-section"
         className="relative min-h-[90vh] flex items-center py-24 md:py-32 overflow-hidden"
       >
-        <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_at_20%_50%,_rgba(255,255,255,0.03)_0%,_transparent_50%)] pointer-events-none" />
+        <Spotlight className="-top-40 left-0 md:left-60 md:-top-20" fill="white" />
         <div className="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-24 w-full relative z-10">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
             {/* Left: Text */}
