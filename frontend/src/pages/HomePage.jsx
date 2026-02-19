@@ -100,74 +100,93 @@ export default function HomePage() {
       <section
         ref={heroRef}
         data-testid="hero-section"
-        className="relative min-h-[90vh] flex items-center py-24 md:py-32 overflow-hidden"
+        className="relative overflow-hidden"
+        style={{ height: 'calc(100vh - 80px)' }}
+        onMouseMove={handleMouseMove}
+        onMouseLeave={handleMouseLeave}
       >
-        <Spotlight className="-top-40 left-0 md:left-60 md:-top-20" fill="white" />
-        <div className="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-24 w-full relative z-10">
-          <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-            {/* Left: Text */}
-            <div className="flex flex-col gap-8">
-              <ScrollReveal>
-                <p className="text-xs font-mono tracking-[0.3em] text-zinc-500 uppercase">
-                  Software Development Studio
-                </p>
-              </ScrollReveal>
+        {/* Spline 3D Background — z-0 */}
+        <div className="absolute inset-0 z-0" data-testid="hero-visual-container">
+          <SplineScene
+            scene="https://prod.spline.design/kZDDjO5HuC9GJUM2/scene.splinecode"
+            className="w-full h-full"
+          />
+        </div>
 
-              <ScrollReveal delay={0.1}>
-                <h1 className="font-heading text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-bold tracking-tighter leading-[0.9] text-white">
-                  Software that feels{' '}
-                  <span className="gradient-text">effortless.</span>
-                </h1>
-              </ScrollReveal>
+        {/* Gradient overlays for readability — z-[2] */}
+        <div className="absolute inset-0 z-[2] pointer-events-none bg-gradient-to-r from-black/90 via-black/50 to-transparent md:from-black/80 md:via-black/40" />
+        <div className="absolute inset-0 z-[2] pointer-events-none bg-gradient-to-t from-[#050505] via-[#050505]/20 to-transparent" />
 
-              <ScrollReveal delay={0.2}>
-                <p className="text-base md:text-lg text-zinc-400 leading-relaxed max-w-lg">
-                  We build web applications, POS systems, eCommerce platforms, and SEO-ready
-                  digital experiences that drive growth and deliver results.
-                </p>
-              </ScrollReveal>
+        {/* Spotlight — z-[3] */}
+        <Spotlight className="-top-40 left-0 md:left-60 md:-top-20 z-[3]" fill="white" />
 
-              <ScrollReveal delay={0.3}>
-                <div className="flex flex-wrap gap-4">
-                  <Link to="/services">
-                    <Button
-                      data-testid="cta-view-services"
-                      className="bg-white text-black hover:bg-zinc-200 rounded-full px-8 h-12 text-sm font-medium transition-all duration-300 hover:scale-105"
-                    >
-                      View Services
-                      <ArrowRight className="ml-2 h-4 w-4" />
-                    </Button>
-                  </Link>
-                  <Link to="/contact">
-                    <Button
-                      data-testid="cta-contact"
-                      variant="outline"
-                      className="border-zinc-800 text-white hover:bg-zinc-900 rounded-full px-8 h-12 text-sm font-medium transition-all duration-300"
-                    >
-                      Contact
-                    </Button>
-                  </Link>
-                </div>
-              </ScrollReveal>
+        {/* Mouse glow — z-[5] */}
+        <div
+          ref={glowRef}
+          className="absolute inset-0 z-[5] pointer-events-none opacity-0 hidden md:block"
+          style={{ transition: 'opacity 0.5s ease' }}
+        />
 
-              <ScrollReveal delay={0.4}>
-                <div className="flex flex-wrap gap-6 pt-4">
-                  {trustItems.map(({ icon: Icon, label }) => (
-                    <div key={label} className="flex items-center gap-2 text-zinc-500">
-                      <Icon className="h-4 w-4" />
-                      <span className="text-xs font-medium">{label}</span>
-                    </div>
-                  ))}
-                </div>
-              </ScrollReveal>
+        {/* Text + CTA overlay — z-10 */}
+        <div className="relative z-10 h-full flex items-end lg:items-center pb-16 lg:pb-0">
+          <div className="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-24 w-full">
+            <div className="max-w-xl lg:max-w-2xl mx-auto lg:mx-0 text-center lg:text-left">
+              <div className="p-6 md:p-8 rounded-2xl bg-white/[0.02] backdrop-blur-[3px] border border-white/[0.04]">
+                <ScrollReveal>
+                  <p className="text-xs font-mono tracking-[0.3em] text-zinc-400 uppercase mb-6">
+                    Software Development Studio
+                  </p>
+                </ScrollReveal>
+
+                <ScrollReveal delay={0.1}>
+                  <h1 className="font-heading text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tighter leading-[0.9] text-white mb-6">
+                    Software that feels{' '}
+                    <span className="gradient-text">effortless.</span>
+                  </h1>
+                </ScrollReveal>
+
+                <ScrollReveal delay={0.2}>
+                  <p className="text-sm md:text-base text-zinc-300 leading-relaxed max-w-lg mx-auto lg:mx-0 mb-8">
+                    We build web applications, POS systems, eCommerce platforms, and SEO-ready
+                    digital experiences that drive growth and deliver results.
+                  </p>
+                </ScrollReveal>
+
+                <ScrollReveal delay={0.3}>
+                  <div className="flex flex-wrap gap-4 mb-6 justify-center lg:justify-start">
+                    <Link to="/services">
+                      <Button
+                        data-testid="cta-view-services"
+                        className="bg-white text-black hover:bg-zinc-200 rounded-full px-8 h-12 text-sm font-medium transition-all duration-300 hover:scale-105"
+                      >
+                        View Services
+                        <ArrowRight className="ml-2 h-4 w-4" />
+                      </Button>
+                    </Link>
+                    <Link to="/contact">
+                      <Button
+                        data-testid="cta-contact"
+                        variant="outline"
+                        className="border-zinc-700 text-white hover:bg-white/10 rounded-full px-8 h-12 text-sm font-medium transition-all duration-300"
+                      >
+                        Contact
+                      </Button>
+                    </Link>
+                  </div>
+                </ScrollReveal>
+
+                <ScrollReveal delay={0.4}>
+                  <div className="flex flex-wrap gap-x-6 gap-y-2 justify-center lg:justify-start">
+                    {trustItems.map(({ icon: Icon, label }) => (
+                      <div key={label} className="flex items-center gap-2 text-zinc-400">
+                        <Icon className="h-3.5 w-3.5" />
+                        <span className="text-xs font-medium">{label}</span>
+                      </div>
+                    ))}
+                  </div>
+                </ScrollReveal>
+              </div>
             </div>
-
-            {/* Right: Visual Container */}
-            <motion.div style={{ y: heroY }} className="hidden lg:block">
-              <ScrollReveal delay={0.3} direction="right">
-                <HeroVisual />
-              </ScrollReveal>
-            </motion.div>
           </div>
         </div>
       </section>
