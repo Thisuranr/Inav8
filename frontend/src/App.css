@@ -54,3 +54,8 @@
 @keyframes spin {
   to { transform: rotate(360deg); }
 }
+
+/* Ensure Spline canvas doesn't steal pointer events from overlay */
+[data-testid="hero-visual-container"] canvas {
+  pointer-events: none !important;
+}
