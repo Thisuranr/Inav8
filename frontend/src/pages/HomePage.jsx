@@ -1,14 +1,14 @@
-import { useRef } from 'react';
+import { useRef, useCallback } from 'react';
 import { Link } from 'react-router-dom';
-import { motion, useScroll, useTransform } from 'framer-motion';
+import { motion } from 'framer-motion';
 import {
   Globe, ShoppingCart, Search, Palette, Smartphone,
   Zap, ArrowRight, Shield, Star, Code
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Spotlight } from '@/components/ui/spotlight';
+import { SplineScene } from '@/components/ui/splite';
 import { ScrollReveal, StaggerContainer, staggerItem } from '@/components/ScrollReveal';
-import HeroVisual from '@/components/HeroVisual';
 
 const trustItems = [
   { icon: Zap, label: 'Fast Delivery' },
