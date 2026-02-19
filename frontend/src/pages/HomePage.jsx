@@ -127,11 +127,12 @@ export default function HomePage() {
           style={{ transition: 'opacity 0.5s ease' }}
         />
 
-        {/* Text + CTA overlay — z-10 */}
-        <div className="relative z-10 h-full flex items-end lg:items-center pb-16 lg:pb-0">
+        {/* Text + CTA overlay — z-10, pointer-events-none so mouse passes to Spline */}
+        <div className="relative z-10 h-full flex items-end lg:items-center pb-16 lg:pb-0 pointer-events-none">
           <div className="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-24 w-full">
             <div className="max-w-xl lg:max-w-2xl mx-auto lg:mx-0 text-center lg:text-left">
-              <div className="p-6 md:p-8 rounded-2xl bg-white/[0.02] backdrop-blur-[3px] border border-white/[0.04]">
+              {/* Glass panel — pointer-events-auto so buttons are clickable */}
+              <div className="p-6 md:p-8 rounded-2xl bg-white/[0.02] backdrop-blur-[3px] border border-white/[0.04] pointer-events-auto">
                 <ScrollReveal>
                   <p className="text-xs font-mono tracking-[0.3em] text-zinc-400 uppercase mb-6">
                     Software Development Studio
