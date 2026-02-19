@@ -106,7 +106,7 @@ export default function HomePage() {
         onMouseLeave={handleMouseLeave}
       >
         {/* Spline 3D Background — z-0 */}
-        <div className="absolute inset-0 z-0" data-testid="hero-visual-container">
+        <div className="absolute inset-0 z-0 pointer-events-none" data-testid="hero-visual-container">
           <SplineScene
             scene="https://prod.spline.design/kZDDjO5HuC9GJUM2/scene.splinecode"
             className="w-full h-full"
