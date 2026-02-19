@@ -76,11 +76,19 @@ const testimonials = [
 
 export default function HomePage() {
   const heroRef = useRef(null);
-  const { scrollYProgress } = useScroll({
-    target: heroRef,
-    offset: ['start start', 'end start'],
-  });
-  const heroY = useTransform(scrollYProgress, [0, 1], [0, -80]);
+  const glowRef = useRef(null);
+
+  const handleMouseMove = useCallback((e) => {
+    if (!glowRef.current) return;
+    const rect = e.currentTarget.getBoundingClientRect();
+    glowRef.current.style.background = `radial-gradient(600px circle at ${e.clientX - rect.left}px ${e.clientY - rect.top}px, rgba(255,255,255,0.08), transparent 60%)`;
+    glowRef.current.style.opacity = '1';
+  }, []);
+
+  const handleMouseLeave = useCallback(() => {
+    if (!glowRef.current) return;
+    glowRef.current.style.opacity = '0';
+  }, []);
 
   return (
     <motion.div
